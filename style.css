@@ -40,7 +40,9 @@ nav a {
     color: white;
     text-decoration: none;
 }
-
+nav a:hover {
+    color: #38bdf8;
+}
 /* Sections */
 
 section {
