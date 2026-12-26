@@ -1,1 +1,27 @@
-g
+body {
+    background-color: lightblue;
+    font-family: Arial, sans-serif;
+}
+h1 {
+    color: navy;
+    text-align: center;
+    font-size: 32px;
+}
+p {
+    color: black;
+    text-align: center;
+    font-size: 16px;
+}
+form {
+    background-color: white;
+    padding: 20px;
+    width: 350px;
+    margin: 20px auto;
+}
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid gray;
+    box-sizing: border-box;
+}
